@@ -167,29 +167,6 @@
   },
   {
     "batches": [],
-    "category": "swe",
-    "cities": [
-      "Bengaluru"
-    ],
-    "closed_at": "2026-11-25T18:01:16.850046+00:00",
-    "company": "Google",
-    "company_slug": "google",
-    "date_posted": "2026-11-16",
-    "degrees": [],
-    "duration_months": null,
-    "first_seen": "2026-11-16T07:40:43.386328+00:00",
-    "id": "custom:google:96299220855595718",
-    "is_remote": false,
-    "skills": [],
-    "start_year": 2027,
-    "status": "closed",
-    "stipend": null,
-    "term": "unknown",
-    "title": "Forward Deployed Engineer Intern, 2027",
-    "url": "https://www.google.com/about/careers/applications/jobs/results/96299220855595718"
-  },
-  {
-    "batches": [],
     "category": "other",
     "cities": [
       "Bengaluru"
@@ -1192,32 +1169,6 @@
     "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004"
   },
   {
-    "batches": [],
-    "category": "swe",
-    "cities": [
-      "Bengaluru"
-    ],
-    "closed_at": "2026-11-25T16:40:46.970721+00:00",
-    "company": "Stripe",
-    "company_slug": "stripe",
-    "date_posted": "2026-07-10",
-    "degrees": [
-      "UG",
-      "PG"
-    ],
-    "duration_months": null,
-    "first_seen": "2026-10-27T07:36:29.514766+00:00",
-    "id": "greenhouse:stripe:8031833",
-    "is_remote": false,
-    "skills": [],
-    "start_year": null,
-    "status": "closed",
-    "stipend": null,
-    "term": "unknown",
-    "title": "Software Engineer, Intern",
-    "url": "https://stripe.com/jobs/search?gh_jid=8031833"
-  },
-  {
     "batches": [
       2025,
       2026
@@ -1496,29 +1447,6 @@
     "term": "unknown",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26016522"
-  },
-  {
-    "batches": [],
-    "category": "other",
-    "cities": [
-      "Bengaluru"
-    ],
-    "closed_at": "2026-11-25T19:10:45.739230+00:00",
-    "company": "American Express",
-    "company_slug": "american-express",
-    "date_posted": "2026-11-18",
-    "degrees": [],
-    "duration_months": null,
-    "first_seen": "2026-11-18T07:10:51.783851+00:00",
-    "id": "oracle_hcm:american-express:26016754",
-    "is_remote": false,
-    "skills": [],
-    "start_year": null,
-    "status": "closed",
-    "stipend": null,
-    "term": "unknown",
-    "title": "Apprentice",
-    "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26016754"
   },
   {
     "batches": [],
@@ -2979,29 +2907,6 @@
     "term": "unknown",
     "title": "Design Evaluation Intern",
     "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Design-Evaluation-Intern_R269128"
-  },
-  {
-    "batches": [],
-    "category": "other",
-    "cities": [
-      "Bengaluru"
-    ],
-    "closed_at": "2026-11-25T19:31:04.413768+00:00",
-    "company": "Analog Devices",
-    "company_slug": "analog-devices",
-    "date_posted": null,
-    "degrees": [],
-    "duration_months": null,
-    "first_seen": "2026-11-25T19:01:16.267622+00:00",
-    "id": "workday:analog-devices:R269139",
-    "is_remote": false,
-    "skills": [],
-    "start_year": null,
-    "status": "closed",
-    "stipend": null,
-    "term": "unknown",
-    "title": "Product Application Intern",
-    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Product-Application-Intern_R269139"
   },
   {
     "batches": [],
